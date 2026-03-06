@@ -7,7 +7,36 @@
      <!-- Tailwind -->
   <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body>
+<body class="bg-[#f3f4f6] min-h-screen text-[#0f172a]">
+
+    <div class="max-w6xl mx-auto p-6">
+
+        <h1 class="text-4xl font-bold text-[#0f2d52] mb-8">
+            Job Application Tracker
+        </h1>
+
+        <!-- Dashboard Card-->
+         <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+
+            <div class="bg-white p-6 rounded-xl shadow-sm border">
+                <p class="text-gray-500">Total</p>
+                <h2 id="totalCount" class="text-3xl font-bold text-[#0f2d52] mt-2">0</h2>
+            </div>
+
+             <div class="bg-white p-6 rounded-xl shadow-sm border">
+                <p class="text-gray-500">Interview</p>
+                <h2 id="interviewCount" class="text-3xl font-bold text-[#0f2d52] mt-2">0</h2>
+            </div>
+
+             <div class="bg-white p-6 rounded-xl shadow-sm border">
+                <p class="text-gray-500">Rejected</p>
+                <h2 id="rejectedCount" class="text-3xl font-bold text-[#0f2d52] mt-2">0</h2>
+            </div>
+
+
+         </div>
+
+    </div>
     
 </body>
 </html>
