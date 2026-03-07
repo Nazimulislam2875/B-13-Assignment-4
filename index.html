@@ -1,12 +1,14 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Job Application Tracker</title>
-     <!-- Tailwind -->
-  <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
 </head>
+
 <body class="bg-[#f3f4f6] min-h-screen text-[#0f172a]">
 
     <div class="max-w6xl mx-auto p-6">
@@ -16,27 +18,77 @@
         </h1>
 
         <!-- Dashboard Card-->
-         <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
 
             <div class="bg-white p-6 rounded-xl shadow-sm border">
                 <p class="text-gray-500">Total</p>
                 <h2 id="totalCount" class="text-3xl font-bold text-[#0f2d52] mt-2">0</h2>
             </div>
 
-             <div class="bg-white p-6 rounded-xl shadow-sm border">
+            <div class="bg-white p-6 rounded-xl shadow-sm border">
                 <p class="text-gray-500">Interview</p>
                 <h2 id="interviewCount" class="text-3xl font-bold text-[#0f2d52] mt-2">0</h2>
             </div>
 
-             <div class="bg-white p-6 rounded-xl shadow-sm border">
+            <div class="bg-white p-6 rounded-xl shadow-sm border">
                 <p class="text-gray-500">Rejected</p>
                 <h2 id="rejectedCount" class="text-3xl font-bold text-[#0f2d52] mt-2">0</h2>
             </div>
 
 
-         </div>
+        </div>
+
+        <!-- Available Job -->
+
+        <div class="flex justify-between items-center mb-4">
+            <h2 class="text-2xl font-semibold text-[#0f2d52]">
+                Available Job
+            </h2>
+            <span id="jobCountText" class="text-gray-500">
+                0 Jobs
+            </span>
+        </div>
+
+        <!-- Tabs -->
+        <div class="flex gap-3 mb-6">
+
+            <button onclick="switchTab('all', this)" class="tab px-4 py-2 rounded-md bg-blue-600 text-white">
+                All
+            </button>
+
+            <button onclick="switchTab('interview', this)" class="tab px-4 py-2 rounded-md bg-gray-200 text-gray-700">
+                Interview
+            </button>
+
+            <button onclick="switchTab('rejected', this)" class="tab px-4 py-2 rounded-md bg-gray-200 text-gray-700">
+                Rejected
+            </button>
+
+        </div>
+
+        <!-- Jobs Container -->
+        <div id="jobsContainer" class="space-y-6"></div>
+
+        <!-- Empty State -->
+        <div id="emptyState" class="hidden bg-white border rounded-xl p-16 text-center">
+
+            <div class="text-6xl mb-6">📄</div>
+
+            <h3 class="text-xl font-semibold text-[#0f2d52]">
+                No jobs available
+            </h3>
+
+            <p class="text-gray-500 mt-2">
+                Check back soon for new job opportunities
+            </p>
+
+        </div>
 
     </div>
-    
+
+      <!-- JS File -->
+  <script src="script.js"></script>
+
 </body>
+
 </html>
