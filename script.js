@@ -1,9 +1,9 @@
 
 const jobs = [
 
-    { id: 1, company: "Mobile First Corp", role: "React Native Developer", location: "Remote", type: "Full-time", salary: "$130,000 - $175,000", description: "Build cross-platform mobile applications using React Native.", status: "none" },
+    { id: 1, company: "Mobile First Corp", role: "React Native Developer", location: "USA", type: "Full-time", salary: "$130,000 - $175,000", description: "Build cross-platform mobile applications using React Native.", status: "none" },
 
-    { id: 2, company: "Create stunning web experience for high-profile clients. Must have portfolio and experience with modern web design trends", status: "none" },
+    { id: 2, company: "WebFlow Agency", role: "Web Designer & Developer", location: "Los Angeles CA", type: "Full-time", salary: "$80,000 - $120,000",description:"Create stunning web experience for high-profile clients. Must have portfolio and experience with modern web design trends", status: "none" },
 
     { id: 3, company: "DataViz Solutions", role: "Data Visualization Specialist", location: "Boston,MA", type: "Part-time", salary: "$125,000 - $165,000", description: "Transform complex data into compelling visualization. Required skills: D3.js, React and strong analytical thinking", status: "none" },
 
